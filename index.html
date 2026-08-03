@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NEXA — Cotización premium: Desarrollo de Plataforma Web para Hotel. $900.000 COP" />
+  <title>NEXA — Cotización | Plataforma Web para Hotel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--3" aria-hidden="true"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="cursor" aria-hidden="true"><div class="cursor__dot"></div><div class="cursor__ring"></div></div>
+  <div class="mouse-light" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo" aria-label="NEXA">
+        <span class="nav__logo-mark">N</span>
+        <span class="nav__logo-text">NEXA</span>
+      </a>
+      <nav class="nav__links" aria-label="Principal">
+        <a href="#hero">Inicio</a>
+        <a href="#incluye">La solución</a>
+        <a href="#panel">Panel</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#inversion">Inversión</a>
+      </nav>
+      <a href="https://wa.me/573208079956?text=quiero%20mi%20pagina%20digital" class="btn btn--sm btn--gradient magnetic" target="_blank" rel="noopener">Solicitar proyecto</a>
+      <button class="nav__burger" id="burger" aria-label="Menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="mobileMenu">
+      <a href="#hero">Inicio</a>
+      <a href="#incluye">La solución</a>
+      <a href="#panel">Panel</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#inversion">Inversión</a>
+      <a href="https://wa.me/573208079956?text=quiero%20mi%20pagina%20digital" class="btn btn--gradient" target="_blank" rel="noopener">Solicitar proyecto</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="badge badge--glow" data-animate="fade">
+            <span class="badge__dot"></span>
+            COTIZACIÓN
+          </div>
+          <h1 class="hero__title" data-split>
+            Desarrollo de Plataforma Web para <span class="text-gradient">Hotel</span>
+          </h1>
+          <p class="hero__desc" data-animate="fade-up">
+            Propuesta integral para digitalizar tu hotel con una plataforma moderna,
+            sistema de reservas en tiempo real y panel administrativo diseñado para
+            que gestiones todo sin complicaciones.
+          </p>
+          <div class="hero__price" data-animate="fade-up">
+            <span class="hero__price-label">Inversión total</span>
+            <div class="hero__price-value">
+              $<span class="counter" data-target="900000">0</span> <span class="hero__currency">COP</span>
+            </div>
+          </div>
+          <div class="hero__features" data-animate="fade-up">
+            <div class="hero__feature">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg>
+              Diseño moderno
+            </div>
+            <div class="hero__feature">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 7V3m8 4V3M3 11h18M5 5h14a2 2 0 012 2v12a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2z"/></svg>
+              Sistema de reservas
+            </div>
+            <div class="hero__feature">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+              Panel admin
+            </div>
+            <div class="hero__feature">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 18v-6m0 0V6m0 6h6m-6 0H6"/><circle cx="12" cy="12" r="9"/></svg>
+              Capacitación
+            </div>
+          </div>
+          <div class="hero__cta" data-animate="fade-up">
+            <a href="https://wa.me/573208079956?text=quiero%20mi%20pagina%20digital" class="btn btn--lg btn--gradient magnetic" target="_blank" rel="noopener">
+              Solicitar proyecto
+              <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#inversion" class="btn btn--lg btn--ghost magnetic">
+              <span class="btn__play">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              </span>
+              Ver cotización
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual" data-animate="hero-mockup">
+          <div class="hero__glow" aria-hidden="true"></div>
+          <div class="mockup mockup--hotel floating" id="hotelMockup">
+            <div class="mockup__chrome">
+              <div class="mockup__dots"><span></span><span></span><span></span></div>
+              <div class="mockup__url">nexa-hotel.demo</div>
+            </div>
+            <div class="mockup__screen">
+              <div class="hotel-site">
+                <div class="hotel-site__nav">
+                  <span class="hotel-site__brand">Lumina Stay</span>
+                  <div class="hotel-site__links"><span></span><span></span><span></span></div>
+                  <span class="hotel-site__book">Reservar</span>
+                </div>
+                <div class="hotel-site__hero">
+                  <div class="hotel-site__img"></div>
+                  <div class="hotel-site__overlay">
+                    <span class="hotel-site__eyebrow">Boutique Hotel</span>
+                    <h3>Experiencia exclusiva<br/>en cada estadía</h3>
+                    <div class="hotel-site__cta-mini">Ver habitaciones</div>
+                  </div>
+                </div>
+                <div class="hotel-site__rooms">
+                  <div class="hotel-site__room"><div class="hotel-site__thumb"></div><span>Suite Deluxe</span></div>
+                  <div class="hotel-site__room"><div class="hotel-site__thumb hotel-site__thumb--2"></div><span>Junior Suite</span></div>
+                  <div class="hotel-site__room"><div class="hotel-site__thumb hotel-site__thumb--3"></div><span>Premium</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="hero__reflection" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INCLUYE -->
+    <section class="section incluye" id="incluye">
+      <div class="container">
+        <div class="section__header" data-animate="fade-up">
+          <span class="section__label">ALCANCE DEL PROYECTO</span>
+          <h2 class="section__title">¿Qué incluye esta inversión?</h2>
+          <p class="section__desc">Todo lo necesario para lanzar una plataforma web profesional, lista para recibir reservas y administrar tu operación diaria.</p>
+        </div>
+        <div class="incluye__grid">
+          <article class="card card--feature tilt-card" data-animate="card" data-delay="0">
+            <div class="card__glow-border"></div>
+            <div class="card__top">
+              <div class="card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+              </div>
+              <span class="card__num">1</span>
+            </div>
+            <h3>Diseño UI/UX</h3>
+            <p>Interfaz elegante, experiencia intuitiva y diseño alineado a la identidad de tu hotel.</p>
+          </article>
+          <article class="card card--feature tilt-card" data-animate="card" data-delay="1">
+            <div class="card__glow-border"></div>
+            <div class="card__top">
+              <div class="card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M9 22V12h6v10"/></svg>
+              </div>
+              <span class="card__num">2</span>
+            </div>
+            <h3>Página principal</h3>
+            <p>Landing impactante con hero, servicios, galería y llamados a la acción orientados a conversión.</p>
+          </article>
+          <article class="card card--feature tilt-card" data-animate="card" data-delay="2">
+            <div class="card__glow-border"></div>
+            <div class="card__top">
+              <div class="card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M8 4v6M16 4v6"/></svg>
+              </div>
+              <span class="card__num">3</span>
+            </div>
+            <h3>Catálogo de habitaciones</h3>
+            <p>Fichas detalladas con fotos, amenidades, tarifas y disponibilidad en tiempo real.</p>
+          </article>
+          <article class="card card--feature tilt-card" data-animate="card" data-delay="3">
+            <div class="card__glow-border"></div>
+            <div class="card__top">
+              <div class="card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 7V3m8 4V3M3 11h18M5 5h14a2 2 0 012 2v12a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2z"/><path d="M9 16l2 2 4-4"/></svg>
+              </div>
+              <span class="card__num">4</span>
+            </div>
+            <h3>Sistema de reservas</h3>
+            <p>Flujo completo de reserva online: fechas, habitación, datos del huésped y confirmación.</p>
+          </article>
+          <article class="card card--feature tilt-card" data-animate="card" data-delay="4">
+            <div class="card__glow-border"></div>
+            <div class="card__top">
+              <div class="card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg>
+              </div>
+              <span class="card__num">5</span>
+            </div>
+            <h3>Base de datos</h3>
+            <p>Arquitectura segura para habitaciones, reservas, usuarios y contenido editable.</p>
+          </article>
+          <article class="card card--feature tilt-card" data-animate="card" data-delay="5">
+            <div class="card__glow-border"></div>
+            <div class="card__top">
+              <div class="card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+              </div>
+              <span class="card__num">6</span>
+            </div>
+            <h3>Panel administrativo</h3>
+            <p>Dashboard intuitivo para gestionar habitaciones, reservas, calendario y contenido.</p>
+          </article>
+          <article class="card card--feature tilt-card" data-animate="card" data-delay="6">
+            <div class="card__glow-border"></div>
+            <div class="card__top">
+              <div class="card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              </div>
+              <span class="card__num">7</span>
+            </div>
+            <h3>Optimización</h3>
+            <p>Rendimiento, SEO técnico, accesibilidad y experiencia fluida en móvil y escritorio.</p>
+          </article>
+          <article class="card card--feature tilt-card" data-animate="card" data-delay="7">
+            <div class="card__glow-border"></div>
+            <div class="card__top">
+              <div class="card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+              </div>
+              <span class="card__num">8</span>
+            </div>
+            <h3>Entrega y capacitación</h3>
+            <p>Despliegue final, documentación y sesión de capacitación para tu equipo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PANEL -->
+    <section class="section panel" id="panel">
+      <div class="container panel__grid">
+        <div class="panel__visual" data-animate="fade-right">
+          <div class="panel__glow" aria-hidden="true"></div>
+          <div class="mockup mockup--admin floating-slow">
+            <div class="mockup__chrome">
+              <div class="mockup__dots"><span></span><span></span><span></span></div>
+              <div class="mockup__url">admin.nexa-hotel</div>
+            </div>
+            <div class="mockup__screen admin">
+              <aside class="admin__sidebar">
+                <div class="admin__logo">NEXA</div>
+                <nav class="admin__nav">
+                  <a class="is-active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-4 0h4"/></svg> Resumen</a>
+                  <a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z"/></svg> Habitaciones</a>
+                  <a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 7V3m8 4V3M3 11h18M5 5h14a2 2 0 012 2v12a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2z"/></svg> Reservas</a>
+                  <a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg> Calendario</a>
+                  <a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 01-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg> Configuración</a>
+                </nav>
+                <a class="admin__logout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4M16 17l5-5-5-5M21 12H9"/></svg> Cerrar sesión</a>
+              </aside>
+              <div class="admin__main">
+                <div class="admin__header">
+                  <div>
+                    <h4>Resumen operativo</h4>
+                    <span>Vista general del hotel</span>
+                  </div>
+                  <div class="admin__avatar"></div>
+                </div>
+                <div class="admin__stats">
+                  <div class="admin__stat">
+                    <span class="admin__stat-label">Habitaciones</span>
+                    <strong>18</strong>
+                    <em>Total activas</em>
+                  </div>
+                  <div class="admin__stat">
+                    <span class="admin__stat-label">Disponibles</span>
+                    <strong>12</strong>
+                    <em>Hoy</em>
+                  </div>
+                  <div class="admin__stat">
+                    <span class="admin__stat-label">Reservas</span>
+                    <strong>07</strong>
+                    <em>Esta semana</em>
+                  </div>
+                  <div class="admin__stat">
+                    <span class="admin__stat-label">Check-ins</span>
+                    <strong>03</strong>
+                    <em>Pendientes</em>
+                  </div>
+                </div>
+                <div class="admin__body">
+                  <div class="admin__table-wrap">
+                    <div class="admin__table-title">Reservas recientes</div>
+                    <table class="admin__table">
+                      <thead>
+                        <tr><th>Huésped</th><th>Habitación</th><th>Fechas</th><th>Estado</th></tr>
+                      </thead>
+                      <tbody>
+                        <tr><td>Ana R.</td><td>Suite 204</td><td>12–15 Ago</td><td><span class="tag tag--ok">Confirmada</span></td></tr>
+                        <tr><td>Carlos M.</td><td>Deluxe 110</td><td>14–16 Ago</td><td><span class="tag tag--warn">Pendiente</span></td></tr>
+                        <tr><td>Laura P.</td><td>Junior 308</td><td>18–20 Ago</td><td><span class="tag tag--ok">Confirmada</span></td></tr>
+                        <tr><td>Diego S.</td><td>Premium 401</td><td>19–22 Ago</td><td><span class="tag tag--info">Check-in</span></td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <div class="admin__side">
+                    <div class="admin__cal">
+                      <div class="admin__cal-title">Calendario</div>
+                      <div class="admin__cal-grid">
+                        <span>L</span><span>M</span><span>X</span><span>J</span><span>V</span><span>S</span><span>D</span>
+                        <span></span><span></span><span class="busy">1</span><span>2</span><span class="busy">3</span><span>4</span><span>5</span>
+                        <span class="today">6</span><span>7</span><span class="busy">8</span><span>9</span><span>10</span><span class="busy">11</span><span>12</span>
+                        <span>13</span><span class="busy">14</span><span class="busy">15</span><span>16</span><span>17</span><span>18</span><span class="busy">19</span>
+                      </div>
+                    </div>
+                    <div class="admin__quick">
+                      <div class="admin__cal-title">Accesos rápidos</div>
+                      <button type="button">+ Nueva reserva</button>
+                      <button type="button">Editar habitación</button>
+                      <button type="button">Ver disponibilidad</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel__content" data-animate="fade-left">
+          <span class="section__label">PANEL ADMINISTRATIVO</span>
+          <h2 class="section__title">Administra tu hotel de forma fácil</h2>
+          <p class="section__desc">Un panel pensado para hoteleros: controla contenido, disponibilidad y reservas desde un solo lugar, sin necesidad de conocimientos técnicos.</p>
+          <ul class="checklist">
+            <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg></span> Editar habitaciones</li>
+            <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg></span> Cambiar imágenes</li>
+            <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg></span> Cambiar precios</li>
+            <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg></span> Modificar horarios</li>
+            <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg></span> Ver reservas</li>
+            <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg></span> Administrar disponibilidad</li>
+            <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg></span> Editar información del hotel</li>
+          </ul>
+          <a href="#cta" class="btn btn--gradient magnetic">Ver panel en acción</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESO -->
+    <section class="section proceso" id="proceso">
+      <div class="container">
+        <div class="section__header" data-animate="fade-up">
+          <span class="section__label">METODOLOGÍA</span>
+          <h2 class="section__title">Proceso de desarrollo</h2>
+          <p class="section__desc">Un flujo claro, transparente y orientado a resultados — de la primera reunión hasta la entrega final.</p>
+        </div>
+        <div class="timeline" data-animate="timeline">
+          <div class="timeline__line"><div class="timeline__progress"></div></div>
+          <div class="timeline__steps">
+            <div class="timeline__step">
+              <div class="timeline__node">
+                <span>01</span>
+              </div>
+              <h3>Análisis</h3>
+              <p>Relevamiento de necesidades, objetivos y estructura del hotel.</p>
+            </div>
+            <div class="timeline__step">
+              <div class="timeline__node">
+                <span>02</span>
+              </div>
+              <h3>Diseño UX/UI</h3>
+              <p>Wireframes, prototipos y diseño visual de alta fidelidad.</p>
+            </div>
+            <div class="timeline__step">
+              <div class="timeline__node">
+                <span>03</span>
+              </div>
+              <h3>Desarrollo</h3>
+              <p>Frontend, backend, base de datos y sistema de reservas.</p>
+            </div>
+            <div class="timeline__step">
+              <div class="timeline__node">
+                <span>04</span>
+              </div>
+              <h3>Pruebas</h3>
+              <p>QA funcional, responsivo y ajustes finales de rendimiento.</p>
+            </div>
+            <div class="timeline__step">
+              <div class="timeline__node">
+                <span>05</span>
+              </div>
+              <h3>Entrega</h3>
+              <p>Despliegue, capacitación y acompañamiento de lanzamiento.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INVERSIÓN -->
+    <section class="section inversion" id="inversion">
+      <div class="container">
+        <div class="section__header" data-animate="fade-up">
+          <span class="section__label">PROPUESTA COMERCIAL</span>
+          <h2 class="section__title">Inversión</h2>
+          <p class="section__desc">Una inversión clara, sin sorpresas. Todo lo esencial para lanzar tu plataforma hotelera.</p>
+        </div>
+
+        <div class="invest glass-card" data-animate="scale-in">
+          <div class="invest__glow-border"></div>
+          <div class="invest__grid">
+            <div class="invest__left">
+              <span class="invest__label">Inversión total</span>
+              <div class="invest__price">$900.000 <span>COP</span></div>
+              <div class="invest__shield" aria-hidden="true">
+                <div class="invest__shield-glow"></div>
+                <svg viewBox="0 0 80 96" fill="none">
+                  <path d="M40 4L8 18v28c0 22 14 36 32 46 18-10 32-24 32-46V18L40 4z" fill="url(#shieldGrad)" stroke="url(#shieldStroke)" stroke-width="1.5"/>
+                  <text x="40" y="58" text-anchor="middle" fill="#fff" font-size="28" font-weight="700" font-family="Inter, sans-serif">$</text>
+                  <defs>
+                    <linearGradient id="shieldGrad" x1="8" y1="4" x2="72" y2="92">
+                      <stop stop-color="#3B82F6" stop-opacity=".35"/>
+                      <stop offset="1" stop-color="#7C3AED" stop-opacity=".45"/>
+                    </linearGradient>
+                    <linearGradient id="shieldStroke" x1="8" y1="4" x2="72" y2="92">
+                      <stop stop-color="#3B82F6"/>
+                      <stop offset="1" stop-color="#9333EA"/>
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </div>
+              <h4 class="invest__includes-title">Incluye</h4>
+              <ul class="invest__list invest__list--ok">
+                <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg></span> Diseño UI/UX</li>
+                <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg></span> Sistema de reservas</li>
+                <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg></span> Panel administrativo</li>
+                <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg></span> Base de datos</li>
+                <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg></span> Diseño responsive</li>
+                <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg></span> Capacitación</li>
+              </ul>
+            </div>
+
+            <div class="invest__right">
+              <div class="invest__block">
+                <h4>No incluye</h4>
+                <ul class="invest__list invest__list--no">
+                  <li><span class="xmark">×</span> Dominio</li>
+                  <li><span class="xmark">×</span> Hosting</li>
+                  <li><span class="xmark">×</span> Correos corporativos</li>
+                  <li><span class="xmark">×</span> Pasarela de pagos</li>
+                  <li><span class="xmark">×</span> Mantenimiento</li>
+                </ul>
+              </div>
+              <div class="invest__meta">
+                <div class="invest__time glass-inner">
+                  <span class="invest__meta-label">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                    Tiempo de entrega
+                  </span>
+                  <strong>3 a 5 semanas</strong>
+                </div>
+                <div class="invest__pay">
+                  <span class="invest__meta-label">Forma de pago</span>
+                  <div class="invest__pay-grid">
+                    <div class="invest__pay-item glass-inner">
+                      <strong>50%</strong>
+                      <span>Inicio</span>
+                    </div>
+                    <div class="invest__pay-item glass-inner">
+                      <strong>50%</strong>
+                      <span>Entrega</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta" id="cta">
+      <div class="container">
+        <div class="cta__box glass-card" data-animate="fade-up">
+          <div class="cta__glow" aria-hidden="true"></div>
+          <h2 class="cta__title">¿Listo para digitalizar tu hotel?</h2>
+          <p class="cta__desc">Da el siguiente paso. Transforma la presencia digital de tu hotel con una plataforma diseñada para convertir visitantes en huéspedes.</p>
+          <a href="https://wa.me/573208079956?text=quiero%20mi%20pagina%20digital" class="btn btn--xl btn--gradient magnetic" target="_blank" rel="noopener">
+            Quiero iniciar mi proyecto
+            <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#hero" class="nav__logo">
+          <span class="nav__logo-mark">N</span>
+          <span class="nav__logo-text">NEXA</span>
+        </a>
+        <p>Diseño y desarrollo web de alto nivel. Experiencias digitales que convierten.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h5>Contacto</h5>
+        <a href="mailto:hola@nexa.dev">hola@nexa.dev</a>
+        <a href="https://wa.me/573208079956?text=quiero%20mi%20pagina%20digital" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+      <div class="footer__col">
+        <h5>Navegación</h5>
+        <a href="#incluye">Solución</a>
+        <a href="#panel">Panel</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#inversion">Inversión</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2026 NEXA. Todos los derechos reservados.</span>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/573208079956?text=quiero%20mi%20pagina%20digital" class="chat-fab magnetic" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0012.04 0C5.45 0 .1 5.35.1 11.94c0 2.1.55 4.15 1.6 5.96L0 24l6.26-1.64a11.9 11.9 0 005.77 1.47h.01c6.59 0 11.94-5.35 11.94-11.94 0-3.19-1.24-6.19-3.46-8.41zM12.04 21.8h-.01a9.86 9.86 0 01-5.02-1.37l-.36-.21-3.71.97.99-3.62-.24-.37a9.84 9.84 0 01-1.51-5.26c0-5.44 4.43-9.87 9.88-9.87 2.64 0 5.12 1.03 6.98 2.9a9.82 9.82 0 012.9 6.97c0 5.44-4.43 9.86-9.86 9.86zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.04-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.08c.15.2 2.09 3.19 5.06 4.47.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></svg>
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
